@@ -1,0 +1,33 @@
+# Taizhou Ascien Biotech Co., Ltd. (Ascien)
+
+> Industry and trade manufacturer of placemats, table mats, coasters, rugs, napkin rings and woven home goods, established in 2010. OEM & ODM customization, free samples, worldwide shipping.
+
+## Key facts
+- Legal name: Taizhou Ascien Biotech Co., Ltd.
+- Brand: Ascien — Home & Table Artisans
+- Founded: 2010
+- Location: No.150, Sanjiang Road, Jiangkou Street, Huangyan District, Taizhou City, Zhejiang, China
+- Phone: +86-576-84880255 | Fax: +86-576-84880199
+- Email: sales@ascien.com
+- Ports: Ningbo / Shanghai
+- Capabilities: OEM & ODM, custom sizes/colors/materials/patterns, private label, free samples design, free logo design, free packaging design
+- Export markets: Europe, America, Australia, Japan, Russia, South Africa, Mid-Asia
+- Product catalog: 114 items across 16 categories
+
+## Main pages
+- [Home](https://www.ascien.com/): company overview and collections
+- [Products](https://www.ascien.com/products.html): full catalog with category filters
+- [About Us](https://www.ascien.com/about.html): company profile and craftsmanship
+- [Contact](https://www.ascien.com/contact.html): address, phone, email
+- [Sitemap](https://www.ascien.com/sitemap.xml): all 114 product detail pages
+
+## Product categories
+- Placemats: PP, PP & PET, PET, Polyester, Paper, Jute, PVC, Natural, Leather
+- Coasters
+- Rugs
+- Table Decoration & Dinner Ware
+- Napkin Rings
+- Candle & Cup Holders
+
+## Product detail pages
+Each of the 114 products has a static detail page at https://www.ascien.com/product-<id>.html (id 0-113) containing the full title, model number, MOQ, port of loading, material, size, color, packaging and other technical specifications.

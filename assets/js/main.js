@@ -82,7 +82,7 @@
 
   /* ---------- Product card template ---------- */
   function cardHTML(p, badge) {
-    const detail = 'product.html?id=' + encodeURIComponent(p.id);
+    const detail = 'product-' + encodeURIComponent(p.id) + '.html';
     return `
       <article class="product-card" data-product-id="${esc(p.id)}">
         <div class="product-card__media">
@@ -193,7 +193,7 @@
       modalEl.querySelector('.modal__title').textContent = p.title;
       modalEl.querySelector('.modal__meta').textContent = 'Item No. ' + p.sku + ' · ' + p.label + ' · OEM / ODM customization available.';
       const cta = modalEl.querySelector('.modal__cta');
-      if (cta) { cta.href = 'product.html?id=' + encodeURIComponent(p.id); cta.textContent = 'View Full Details →'; }
+      if (cta) { cta.href = 'product-' + encodeURIComponent(p.id) + '.html'; cta.textContent = 'View Full Details →'; }
       modalEl.classList.add('is-open');
     });
   }
