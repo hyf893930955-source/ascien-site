@@ -587,16 +587,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   transition: transform var(--dur-slow) var(--ease-out);
 }
 .showcase:hover .showcase__media img { transform: scale(1.03); }
-.showcase__inset {
-  position: absolute; top: 50%; left: -64px;
-  width: 168px; height: 168px;
-  transform: translateY(-50%);
-  background: var(--sand-0); padding: 12px;
-  border-radius: var(--radius-sm);
-  box-shadow: var(--shadow-md);
-}
-.showcase--reverse .showcase__inset { left: auto; right: -64px; }
-.showcase__inset img { width: 100%; height: 100%; object-fit: contain; }
 
 /* ============================================================
    Product grid & cards
@@ -1030,11 +1020,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .showcase--reverse .showcase__media { order: 0; }
   .showcase--reverse .showcase__panel { order: 0; }
   .showcase__media { min-height: 260px; }
-  .showcase__inset, .showcase--reverse .showcase__inset {
-    position: static; transform: none; width: 100%; height: auto;
-    max-width: 180px; margin: -60px auto 1rem; box-shadow: var(--shadow-md);
-  }
-  .showcase__inset img { aspect-ratio: 1; }
   .news-grid, .service-grid { grid-template-columns: repeat(2, 1fr); }
   .values-grid, .stat-grid { grid-template-columns: repeat(2, 1fr); }
   .cta-band__actions { align-items: flex-start; }
